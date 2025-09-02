@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የግብርና ምርት ውል መመሪያዎች</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans Ethiopic', sans-serif;
+            background: linear-gradient(135deg, #f8f4e9 0%, #e6f0e6 100%);
+            color: #2c3e50;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-bottom: 5px solid #006747; /* Ethiopian green */
+        }
+        
+        h1 {
+            color: #006747;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #e74c3c;
+            margin-top: 10px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        details {
+            border: none;
+        }
+        
+        summary {
+            padding: 22px 25px;
+            background: linear-gradient(135deg, #006747 0%, #005238 100%);
+            color: white;
+            font-size: 1.4rem;
+            font-weight: 700;
+            cursor: pointer;
+            position: relative;
+            list-style: none;
+            padding-left: 70px;
+            transition: all 0.3s ease;
+        }
+        
+        summary:hover {
+            background: linear-gradient(135deg, #005238 0%, #003d29 100%);
+        }
+        
+        summary::before {
+            content: "ክፍል";
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #f39c12;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        summary::after {
+            content: "▼";
+            position: absolute;
+            right: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: transform 0.3s ease;
+            font-size: 0.9rem;
+        }
+        
+        details[open] summary::after {
+            transform: translateY(-50%) rotate(180deg);
+        }
+        
+        details[open] summary {
+            border-radius: 12px 12px 0 0;
+        }
+        
+        .content {
+            padding: 30px;
+            background: #f9f9f9;
+            border-left: 5px solid #f39c12;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            summary {
+                font-size: 1.2rem;
+                padding: 18px 20px 18px 60px;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            summary {
+                font-size: 1.1rem;
+                padding: 15px 15px 15px 55px;
+            }
+            
+            summary::before {
+                width: 35px;
+                height: 35px;
+                left: 15px;
+            }
+            
+            .content {
+                font-size: 1rem;
+            }
+        }
+        a{
+            font-weight: 700;
+            text-decoration: none;
+            font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>የግብርና  መመሪያዎች</h1>
+        </header>
+        
+        <main>
+            <div class="card">
+                <details>
+                    <summary>ክፍል አንድ</summary>
+                    <div class="content">
+                      <a href="book3.html#1">ጠቅላላ </a> 
+                    </div>
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል ሁለት</summary>
+                    <div class="content">
+                      <a href="book3.html#2">በግብርና ምርት ውል አስመራች ለአምራች ስለሚሰጥ የድጋፍ ወሰንና አፈጻጸም</a>  
+                    </div>
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል ሦስት</summary>
+                    <div class="content">
+                       <a href="book3.html#3">ውልን ስለሚለውጡ ሁኔታዎች</a> 
+                    </div>
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል አራት</summary>
+                    <div class="content">
+                      <a href="book3.html#4">ከአቅም በላይ የሆነ ኃይል ሲፈጠር ስለማሳወቅ</a>  
+                    </div>
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል አምስት</summary>
+                    <div class="content">
+                     <a href="book3.html#5">የግብርና ምርት ውል ተሳተፊዎች መስፈርት እና የብቃት ማረጋገጫ ሰርተፊኬት አሰጣጥ</a>   
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል ስድስት</summary>
+                    <div class="content">
+                       <a href="book3.html#6">የውል ሀሳብ ማቅረቢያ፣ መመርመሪያ ጊዜ እና የውል ዘመን። </a> 
+                    </div>
+                </details>
+            </div>
+            
+            <div class="card">
+                <details>
+                    <summary>ክፍል ሰባት</summary>
+                    <div class="content">
+                       <a href="book3.html#7">ልዩ ልዩ ድንጋጌዎች። </a> 
+                    </div>
+                </details>
+            </div>
+        </main>
+        <strong><a href="../search.html" style="text-decoration: none; color: rgb(15, 15, 15); margin-bottom: 30px; padding: 10px; font-size: 22px; margin-right: 100px;  background-color: none;  background-color: none;">◀️Back</a></strong>
+        <footer>
+            <p>© 2017 የግብርና ምርት ውል መመሪያዎች - ሁሉም መብቶች የተጠበቁ ናቸው</p>
+        </footer>
+    </div>
+
+
+</body>
+</html>

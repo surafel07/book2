@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    a{
+      font-size: larger;
+      text-decoration: none;
+      color: black;
+      transition: all 0.3s ease-in-out;
+    }
+  a,summary{
+margin-top:10px;
+cursor: pointer;
+  }
+details summary::marker {
+  content: none; 
+}
+summary{
+  font-size: larger;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+summary:hover{
+  color: #105c06;
+  transform: translateX(10px);
+}
+a:hover{
+  transform: translateX(10px);
+  color: hsl(113, 89%, 22%);
+}
+.a{
+  border-radius: 1px;
+  box-shadow: 1px 1px 1px 1px rgb(150, 141, 141);
+  min-width: 140px;
+  padding-left: 10px;
+  padding-top: 10px;
+  position: absolute;
+  background-color: hsl(60, 33%, 95%);
+}
+.a a{
+  font-size: large;
+  margin: 3px;
+   min-width: 140px;
+   transition: all 0.3s ease;
+}
+.a a:hover{
+  font-size: larger;
+  color: rgb(56, 128, 27);
+  margin-left: 10px;
+}
+.agri{
+  background-color: #05bd33;
+  width: 100%;
+  height:80px;
+  margin-top:30px;
+  margin-left: -10px;
+  padding-right: 18.2px;
+
+}
+p{
+  font-size: 20px;
+  margin-left: 500px;
+  margin-top: -60px;
+  cursor: pointer;
+}
+p:hover{
+  color: #ebe9e8;
+  font-size: 20px;
+}
+hr{
+  background-color: #05bd33;
+  width: 100%;
+  height: 8px;
+  margin-left: -10px;
+  padding-right: 16.49999px;
+}
+.agrri{
+  height:500px;
+  width: 420px;
+  margin-left: 1100px;
+  filter: brightness(50%);
+  transition: 0.11s all ease-in-out;
+  border: 1px solid white;
+  border-radius:10px;
+}
+.agrri:hover{
+  transform: scale(0.96);
+}.agr{
+  margin-top: 10px;
+  margin-left: -2px;
+  display: flex; 
+}
+.agr  .ss{
+  margin: 30px;
+  border: 0.2px solid rgb(231, 238, 231);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 40px;
+  border-width: 2px;
+  width: 160px;
+  height: 240px;
+  transition:all 0.30s ease-in-out;
+  margin-left: 26px;
+}
+.ss:hover{
+  transform: translateX(-20px);
+box-shadow: 2px 2px 2px 2px gray;
+
+
+}
+.ss a img{
+font-size: x-large;
+color: #0e0d0d;
+font-weight: 700;
+text-align:center;
+width: 180px;
+height: 240px;
+margin-left: -10px;
+
+}
+  </style>
+</head>
+<body>
+  <hr>
+  <div style="display: flex; gap: 30px; margin-left: 500px; margin-top: 18px;">
+    <img src="./book2/logo.png" alt="" width="40px" height="40px">
+    <a href="search.html">Home</a>
+    <a href=".">Current-issue</a>
+     <details>
+      <summary>Library</summary>
+      <div class="a">
+    <a href="">MOA-Library</a><br>
+    <a href="">EIER-Library</a><br>
+    <a href="">ATI-Library</a><br>
+   
+    </div>
+    </details>
+   
+    <details>
+      <summary>Department</summary>
+      <div class="a">
+        
+    <a href="">Proclamation</a><br>
+    <a href="">Directive</a><br>
+    <a href="">Jornals</a><br>
+    <a href="">Report</a><br>
+    <a href="">Books</a><br>
+    <a href="">Policy</a><br>
+    <a href="">Oprational Form</a><br>
+    <a href="">Manual</a><br>
+    <a href="">Guideline</a>
+    </div>
+    </details>
+    <a href="sign up.html">Sign up</a>
+    <a href="login.html">Login</a>
+  </div>
+  <div class="agri">
+  </div>
+   <p>Home </p><br>
+   <br><br><br><br>
+   <a href=""></a>
+  <div class="agr">
+    <div style="margin-left: 150px;">
+    <div class="ss" > <a href=""><img src="./img/books.jpg" alt=""></a></div> 
+    <div class="ss" ><a href=""><img src="./img/OPERATIONAL.png" alt=""></a></div>  
+     <div class="ss" ><a href=""><img src="./img/Operational Procedure.jpg" alt=""></a></div>  
+  </div>
+<div>
+    <div class="ss"><a href=""><img src="./img/kl.jpg" alt=""></a></div>
+    <div class="ss"><a href=""><img src="./img/DIRECTIVE.png" alt=""></a></div>
+  </div>
+    <div >
+   <div class="ss"><a href=""><img src="./img/GUIDELIN.jpg" alt=""></a></div>
+    <div class="ss" ><a href=""><img src="./img/POLICY.jpg" alt=""></a></div>
+</div>
+<div >
+    
+    <div class="ss"><a href=""><img src="./img/REPORTS.jpg" alt=""></a></div>
+    <div class="ss"><a href=""><img src="./img/MANUALS.png" alt=""></a></div>
+  </div>
+  <div style="margin-left:-20px;">
+    <div class="ss"><a href=""><img src="./img/JOURNALS.jpg" alt=""></a></div>
+    <div class="ss"><a href=""><img src="./img/Conference Proceeding.png" alt=""></a></div>
+  </div>
+  </div>
+</body>
+</html>
